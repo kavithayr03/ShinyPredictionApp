@@ -1,0 +1,29 @@
+---
+title: "ShinyPredictionApp Presentation"
+author: "Kavitha R"
+date: "1/7/2026"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Project Overview
+
+This Shiny app allows users to input two numbers and get a prediction. 
+It demonstrates a basic interactive web application using R and Shiny.
+
+## How the App Works
+
+- **Inputs**:
+  - `Enter first number`: Numeric input for the first value
+  - `Enter second number`: Numeric input for the second value
+  - `Predict` button: Calculates the result
+
+- **Output**:
+  - Displays the predicted value (currently sum of two numbers)
+
+## Summary
+
+The app demonstrates reactive programming in Shiny and can be extended to more complex prediction models in the future.
